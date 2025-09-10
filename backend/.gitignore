@@ -1,0 +1,39 @@
+# --- Node.js ---
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# --- Build outputs ---
+dist/
+build/
+.tmp/
+.temp/
+
+# --- IDE / Editor ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*.log
+
+# --- OS files ---
+.DS_Store
+Thumbs.db
+
+# --- Env / Config ---
+.env
+
+# --- SQLite DB ---
+backend/src/data/chatbot.db
+backend/src/data/*.sqlite
+backend/src/data/*.sqlite3
+
+# --- Docker ---
+*.pid
+*.seed
+docker-compose.override.yml
